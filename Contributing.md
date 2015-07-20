@@ -1,0 +1,10 @@
+TODO: fix formatting and add download links, copy/pasted from googlecode
+
+Downloads can be found here:
+http://tasvideos.org/EmulatorResources/Tastools.html
+
+#How to contribute TAS tools
+
+= Introduction =
+
+TAStools is maintained by [http://code.google.com/p/tastools/people/list us]. To contribute utilities to this project, or help maintain existing ones, email the request to [http://tasvideos.org/Adelikat.html adelikat], admin of [http://tasvideos.org/ TASVideos].
